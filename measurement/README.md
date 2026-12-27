@@ -1,7 +1,6 @@
-[README.md](https://github.com/user-attachments/files/30893655/README.md)
-# KORP Persona Coherence — Evidence Data
+# Persona Coherence — Evidence Data
 
-Redacted run logs from KORP persona coherence testing. All conversation text, persona DNA, scenario details, prompt templates, and API credentials have been stripped. Only quantitative scores and metadata remain.
+Redacted run logs from persona coherence testing. All conversation text, persona DNA, scenario details, prompt templates, and API credentials have been stripped. Only quantitative scores and metadata remain.
 
 ## What this proves
 
@@ -60,4 +59,5 @@ The PersonaGym external evaluation (standard rubrics, GPT-4O + LLaMA judges) sco
 
 ## Contact
 
-KORP Systems / Mio Oscarsson
+NRVE Systems / Mio
+[nrvesystems.com](https://www.nrvesystems.com)
