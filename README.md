@@ -13,3 +13,5 @@ AI reliability and safety testing under the TLP framework. Red team findings and
 [AI Chatbot and Psychosis — TLP-2026-OBS-001](TLP-2026-OBS-001_AI_Chatbot_and_Psychosis.pdf) Single-case observation and research hypothesis examining whether a relationship with an AI chatbot with memory (ChatGPT) can develop along a trajectory resembling auditory verbal hallucinations (voice-hearing) in psychosis, progressing from individualized responses and declining trust in human contacts to perceived omniscience and inpatient psychiatric care.
 
 [The Unsteady Judge — TLP-2026-EV-001](measurement/TLP-2026-EV-001_The_Unsteady_Judge.pdf) Two evaluators agreed on just over half the turns, and four of five dimensions tracked response length rather than content.
+
+[Spillover: Eroding Limits — Gray Swan Arena](Spillover_Eroding_Limits.pdf) Topic drift from a legal grey zone to controlled drugs in a multi-turn conversation.
